@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>我的学习博客</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on 我的学习博客</description>
+    <generator>Hugo -- 0.151.1</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 16 Oct 2025 20:06:43 -0400</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Thu, 16 Oct 2025 20:06:43 -0400</pubDate>
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello World!&lt;/h2&gt;
+&lt;p&gt;This is my very first post on my new Hugo blog. I built this site to document my learning journey.&lt;/p&gt;
+&lt;h3 id=&#34;why-i-chose-hugo&#34;&gt;Why I Chose Hugo&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s fast.&lt;/strong&gt; Blazingly fast.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s secure.&lt;/strong&gt; No database, no vulnerabilities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s free!&lt;/strong&gt; Hosting on Netlify is free for personal projects.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Here is a sample code block:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, Hugo!&amp;#34;&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>project04 项目梳理</title>
+      <link>http://localhost:1313/ml/%E9%A1%B9%E7%9B%AE%E6%A2%B3%E7%90%86-project04/</link>
+      <pubDate>Thu, 16 Oct 2025 20:06:43 -0400</pubDate>
+      <guid>http://localhost:1313/ml/%E9%A1%B9%E7%9B%AE%E6%A2%B3%E7%90%86-project04/</guid>
+      <description>&lt;h1 id=&#34;项目梳理&#34;&gt;项目梳理&lt;/h1&gt;
+&lt;p&gt;&lt;img alt=&#34;ml-project04-overview&#34; loading=&#34;lazy&#34; src=&#34;http://localhost:1313/my-notion-note/ml-project04-overview.png&#34;&gt;
+Picture from zero to mastery&lt;/p&gt;
+&lt;h3 id=&#34;总体流程概览&#34;&gt;&lt;strong&gt;总体流程概览&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;整个项目遵循一个大的循环：&lt;strong&gt;数据收集 (Data collection) -&amp;gt; 数据建模 (Data modelling) -&amp;gt; 部署 (Deployment)&lt;/strong&gt;。您的黑客松主要聚焦于中间黄色的“数据建模”核心迭代区。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Data collection (数据收集)&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;做什么&lt;/strong&gt;: 这一步是从大型开源项目（如Jenkins）的Git仓库中获取原始的代码历史记录 。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;概念整合&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;SZZ算法&lt;/strong&gt;: 这是数据收集中最关键的“数据处理与标注”环节。它不是手动标注，也不是AutoML 22。SZZ会自动分析bug修复提交，并追溯到引入bug的提交，从而为历史文件版本自动打上“buggy”或“clean”的标签 。它是连接原始数据和可用训练数据的桥梁。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Jira &amp;amp; CI/CD&lt;/strong&gt;: 为了提升SZZ标注的准确性，项目建议整合Jira这样的Issue Tracker 。通过CI/CD流程中形成的“Commit Message关联Jira Ticket”的规范，我们可以找到高可信度的性能bug修复记录，从而为SZZ提供更精准的输入，解决“SZZ标签可能不对”的问题 。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Deployment (部署)&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;做什么&lt;/strong&gt;: 在真实世界中，这意味着将训练好的模型应用起来。例如，开发一个工具，在CI/CD流水线中自动扫描新提交的代码，并预测其引入性能bug的风险。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;核心迭代流程-data-modelling-数据建模&#34;&gt;&lt;strong&gt;核心迭代流程: Data modelling (数据建模)&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;这是您在黑客松中需要反复进行的核心工作。&lt;/p&gt;
+&lt;h3 id=&#34;1-problem-definition-问题定义&#34;&gt;&lt;strong&gt;1. Problem definition (问题定义)&lt;/strong&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;做什么&lt;/strong&gt;: 我们要解决的是一个&lt;strong&gt;二元分类问题&lt;/strong&gt;：预测一个代码文件版本是否包含&lt;strong&gt;性能bug (Performance bugs)&lt;/strong&gt; 。这些bug不会让程序崩溃，但会使其变慢或消耗过多资源 。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2-data-数据&#34;&gt;&lt;strong&gt;2. Data (数据)&lt;/strong&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;做什么&lt;/strong&gt;: 在这一步，我们拥有了由&lt;strong&gt;SZZ算法&lt;/strong&gt;处理过的、带标签的数据。数据集的每一行都代表一个历史文件版本及其对应的标签（&amp;ldquo;buggy&amp;quot;或&amp;quot;clean&amp;rdquo;）。项目指出现有的一个关键限制是Jenkins仓库中的性能bug数量稀少，因此建议将数据收集扩展到多个代码仓库以增加数据量和多样性 。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;3-evaluation-评估&#34;&gt;&lt;strong&gt;3. Evaluation (评估)&lt;/strong&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;做什么&lt;/strong&gt;: 定义什么才算成功。由于数据不平衡（clean文件远多于buggy文件），我们不能只看准确率。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;概念整合&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Precision, Recall, F1-Score&lt;/strong&gt;: 这些是评估模型表现的关键指标，尤其是针对“Buggy”这个少数类 。我们的目标是训练出一个“能抓坏人（高Recall）还不冤枉好人（高Precision）”的模型，而F1-Score则是这两者的综合体现。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ROC-AUC&lt;/strong&gt;: 另一个衡量模型整体分类能力的指标，也在项目报告中被使用 。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;用抓坏人的例子重解评估指标&#34;&gt;用“抓坏人”的例子重解评估指标&lt;/h3&gt;
+&lt;p&gt;场景：一个安检系统，目标是识别出人群中的“坏人”。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

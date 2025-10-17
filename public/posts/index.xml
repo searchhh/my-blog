@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on 我的学习博客</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on 我的学习博客</description>
+    <generator>Hugo -- 0.151.1</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 16 Oct 2025 20:06:43 -0400</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Thu, 16 Oct 2025 20:06:43 -0400</pubDate>
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello World!&lt;/h2&gt;
+&lt;p&gt;This is my very first post on my new Hugo blog. I built this site to document my learning journey.&lt;/p&gt;
+&lt;h3 id=&#34;why-i-chose-hugo&#34;&gt;Why I Chose Hugo&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s fast.&lt;/strong&gt; Blazingly fast.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s secure.&lt;/strong&gt; No database, no vulnerabilities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It&amp;rsquo;s free!&lt;/strong&gt; Hosting on Netlify is free for personal projects.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Here is a sample code block:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;log&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, Hugo!&amp;#34;&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+  </channel>
+</rss>
