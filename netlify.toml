@@ -1,0 +1,8 @@
+# Netlify configuration file
+[build]
+  publish = "public"
+  command = "hugo --gc --minify"
+
+[build.environment]
+  # Tell Netlify to use the same Hugo version as you
+  HUGO_VERSION = "0.151.1"
