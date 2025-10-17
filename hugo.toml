@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "admirable-daifuku-eb7dd9.netlify.app"
 languageCode = "en" # 将网站语言设置为中文
 title = "我的学习博客" # 修改成你想要的网站标题
 theme = 'PaperMod'
